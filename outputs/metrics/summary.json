@@ -1,0 +1,5 @@
+{
+    "best_cv_model": "NeuralNet",
+    "best_cv_accuracy": 0.827185989580064,
+    "selected_final_model": "NeuralNet"
+}
